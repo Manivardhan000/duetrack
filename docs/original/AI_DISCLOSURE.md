@@ -1,0 +1,2 @@
+# AI usage
+ChatGPT assisted with hypothetical persona design, decision matrix, product scope, React/FastAPI/SQLite code, test design/execution, documentation and review preparation. It did not conduct interviews, record participants, obtain consent, deploy a public URL, or validate adoption. Candidate should inspect code, reproduce tests, understand each tradeoff, and add their own primary evidence. Attach the original share link or actual exported conversation in the assessment; this disclosure is a summary, not a transcript.

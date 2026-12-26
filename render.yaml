@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: duetrack-demo
+    runtime: docker
+    plan: starter
+    envVars:
+      - key: DUETRACK_PASSWORD
+        sync: false
+      - key: DUETRACK_SEED
+        value: "1"
+    disk:
+      name: ledger
+      mountPath: /app/data
+      sizeGB: 1

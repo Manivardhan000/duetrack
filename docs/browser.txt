@@ -1,0 +1,1 @@
+PASS: desktop dashboard, receipt allocation, search, reminder, reload persistence, mobile navigation and dialog (390px); no viewport overflow.
